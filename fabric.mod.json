@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nexus",
+  "version": "${version}",
+  "name": "Nexus Client",
+  "description": "Client-side utility overlay: ESP, Freecam, Fullbright, chunk tools, player tracking, ClickGUI and touch GUI.",
+  "authors": ["Nexus"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nexus.NexusClient"]
+  },
+  "mixins": ["nexus.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": ">=1.21 <=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
